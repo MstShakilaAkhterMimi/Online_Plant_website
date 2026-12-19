@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Planet | Plant Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark main-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-leaf-fill me-2"></i>Green Planet</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="indoor-plants.html">Indoor Plants</a></li>
+        <li class="nav-item"><a class="nav-link" href="outdoor-plants.html">Outdoor Plants</a></li>
+        <li class="nav-item"><a class="nav-link" href="flower-plants.html">Flower Plants</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-light btn-sm ms-lg-3 mt-2 mt-lg-0" href="products.html" aria-label="Shopping cart">Cart</a> <span id="cartCount" class="badge text-bg-success">0</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero-section">
+  <div class="container text-center">
+    <span class="hero-kicker">Welcome to Green Planet</span>
+    <h1 class="display-4 fw-bold mt-3">Bring Nature Into Your Life</h1>
+    <p class="lead mx-auto mt-3">Discover beautiful indoor and outdoor plants to make your home, garden and workspace greener.</p>
+    <a href="indoor-plants.html" class="btn btn-success btn-lg mt-3">Explore Plants</a>
+  </div>
+</header>
+
+<main>
+  <section class="py-5">
+    <div class="container">
+      <div class="section-heading text-center mb-4">
+        <h2>Find Your Favourite Plants</h2>
+      </div><div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card info-card h-100">
+            <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Indoor house plants">
+            <div class="card-body">
+              <h5 class="card-title">Indoor Plants</h5>
+              <p class="card-text">Beautiful indoor plants to decorate your home and create a refreshing atmosphere.</p>
+              <a href="indoor-plants.html" class="btn btn-outline-success">Explore Plants</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card info-card h-100">
+            <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Outdoor green plants">
+            <div class="card-body">
+              <h5 class="card-title">Outdoor Plants</h5>
+              <p class="card-text">Explore plants that bring colour and natural beauty to gardens and balconies.</p>
+              <a href="outdoor-plants.html" class="btn btn-outline-success">Explore Plants</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card info-card h-100">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Flowering plants">
+            <div class="card-body">
+              <h5 class="card-title">Flower Plants</h5>
+              <p class="card-text">Add lovely colours and fragrance to your surroundings with flowering plants.</p>
+              <a href="flower-plants.html" class="btn btn-outline-success">Explore Plants</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 soft-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <img class="img-fluid rounded-4 shadow-sm about-image" src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1100&q=80" alt="Collection of potted green plants">
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold mt-2">Make Every Space Greener</h2>
+          <p>Green Planet is a plant store for people who love nature. Explore a variety of indoor, outdoor and flowering plants for your home, office, balcony and garden.</p>
+          <p>Our aim is to make it easy to discover plants and bring more greenery into everyday life.</p>
+          <a href="indoor-plants.html" class="btn btn-success">Browse Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer py-4">
+  <div class="container text-center">
+    <h5 class="fw-bold">
+      <i class="bi bi-leaf-fill me-2"></i>Green Planet
+    </h5>
+    <small>&copy; 2026 Green Planet.</small>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

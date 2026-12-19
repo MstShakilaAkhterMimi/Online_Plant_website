@@ -1,0 +1,28 @@
+body { font-family: Arial, sans-serif; color: #26352b; background: #fff; }
+.main-nav { background: #176b3a; }
+.navbar-brand { font-size: 1.35rem; }
+.nav-link { font-weight: 500; margin-left: .35rem; }
+.nav-link:hover, .nav-link.active { color: #d8f3dc !important; }
+.hero-section { padding: 105px 0; color: #fff; background: linear-gradient(rgba(12,55,31,.66),rgba(12,55,31,.66)), url('https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1800&q=85') center/cover; }
+.hero-section p { max-width: 720px; }
+.hero-kicker, .eyebrow, .section-heading span { color: #d7f5d8; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: .82rem; }
+.page-banner { padding: 65px 0; color: #fff; background: linear-gradient(rgba(23,107,58,.78),rgba(23,107,58,.78)), url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1600&q=80') center/cover; }
+.section-heading span { color: #198754; }
+.section-heading h2 { color: #174d2d; font-weight: 700; margin-top: .5rem; }
+.section-heading p { color: #68766c; }
+.info-card { border: 1px solid #e1eadf; border-radius: 12px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.info-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(23,80,43,.12); }
+.info-card .card-img-top { height: 205px; object-fit: cover; }
+.info-card .card-title { color: #176b3a; font-weight: 700; }
+.info-card .card-text { color: #657168; }
+.plant-price { color: #198754; }
+.soft-section { background: #f3f8ef; }
+.about-image { width: 100%; max-height: 390px; object-fit: cover; }
+.eyebrow { color: #198754; }
+.count-box { background: #edf7ed; border: 1px solid #cde7cf; color: #176b3a; border-radius: 30px; padding: 10px 22px; font-size: 1rem; }
+.count-box strong { font-size: 1.1rem; }
+.contact-panel { padding: 30px; border: 1px solid #e1eadf; border-radius: 14px; box-shadow: 0 8px 25px rgba(20,70,35,.07); }
+.form-control:focus { border-color: #198754; box-shadow: 0 0 0 .2rem rgba(25,135,84,.15); }
+.site-footer { background: #124b2b; color: #eaf5ec; }
+.site-footer p, .site-footer small { color: #d0e5d5; }
+@media (max-width: 767px) { .hero-section { padding: 75px 0; } .hero-section h1 { font-size: 2.25rem; } .page-banner { padding: 48px 0; } .contact-panel { padding: 22px; } }
